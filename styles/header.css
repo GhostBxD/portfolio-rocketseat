@@ -19,6 +19,7 @@ header .profile {
   height: 120px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 3%;
   border: 3px solid var(--red)
 }
 
@@ -35,4 +36,48 @@ header p strong {
 header .about {
   max-width: 500px;
   line-height: 1.5;
+}
+
+header .techs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+header .techs li {
+  list-style: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-family: var(--font-inconsolata);
+  font-size: 14px;
+  font-weight: 500;
+  background-color: var(--gray-400);
+  color: var(--gray-100);
+  transition: transform 0.2s;
+}
+
+header .techs li:hover {
+  transform: scale(1.05);
+}
+
+/* Cores Individuais */
+
+header .techs .html{
+  background-color: var(--red);
+}
+
+header .techs .css{
+  background-color: var(--blue);
+}
+
+header .techs .js{
+  background-color: var(--yellow);
+  color: var(--gray-500);
+}
+
+header .techs .python{
+  background-color: var(--green);
+  color: var(--gray-500);
 }
