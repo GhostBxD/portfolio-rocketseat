@@ -18,7 +18,7 @@
       <img src="assets/Eu mermo.png" alt="Foto de Perfil" class="profile">
       <p> Hello Word! Meu nome é <strong>Daniel Antunes</strong> e eu sou</p>
       <h1>Desenvolvedor FullStack</h1>
-      <p class="about"> Texto Breve...</p>
+      <p class="about"> Não faço ideia do que escrever. </p>
       <ul class="techs">
         <li class="html">HTML</li>
         <li class="css">CSS</li>
@@ -29,23 +29,23 @@
   </header>
 
   <section id="projects">
-    <div class="container">
+    <div class="container" data-animate>
       <h2> Veja os projetos em Destaque</h2>
 
-      <div class="projects-grid">
-        <article class="project-card">
+      <div class="projects-grid" data-animate>
+        <article class="project-card" data-animate>
           <img src="assets/thumbnail-project/Thumbnail_Project-01.png" alt="Tech News">
           <h3>Tech News</h3>
           <p>Layout de um portal de tecnologia moderno e responsivo.</p>
         </article>
 
-        <article class="project-card">
+        <article class="project-card" data-animate>
           <img src="assets/thumbnail-project/Thumbnail_Project-02.png" alt="Página de Receitas">
           <h3>Página de receitas</h3>
           <p>Projeto de listagem de receitas com imagens e tagas de ingredientes.</p>
         </article>
 
-        <article class="project-card">
+        <article class="project-card"  data-animate>
           <img src="assets/thumbnail-project/Thumbnail_Project-03.png" alt="Pagina de Turismo">
           <h3>Página de turismo</h3>
           <p>Site sobre destinos turísticos incriveis com fotos e dicas.</p>
@@ -55,23 +55,23 @@
   </section>
 
   <section id="services">
-    <div class="container">
+    <div class="container" data-animate>
       <h2>Como posso ajudar o seu negócio</h2>
 
-      <div class="services-grid">
-        <div class="service-card">
+      <div class="services-grid" data-animate>
+        <div class="service-card" data-animate>
           <img src="assets/logos/code.svg" alt="icon Website">
           <h3>WebSites e Aplicações</h3>
           <p>Desenvolvimento de interfaces modernas e resposivas.</p>
         </div>
 
-        <div class="service-card">
+        <div class="service-card" data-animate>
           <img src="assets/logos/api.svg" alt="icon API">
           <h3>APIs e Banco de Dados </h3>
           <p>Criação e integração de sistemas e dados escaláveis.</p>
         </div>
 
-        <div class="service-card">
+        <div class="service-card" data-animate>
           <img src="assets/logos/devops.svg" alt="icon DevOps">
           <h3>DevOps</h3>
           <p>Automação e monitoramento de aplicações e servidores.</p>
@@ -79,5 +79,46 @@
       </div>
     </div>
   </section>
+
+  <footer id="contact">
+  <div class="container" data-animate>
+    <h2>Gostou do meu trabalho?</h2>
+    <p>Entre em contato ou acompanhe minhas redes sociais!</p>
+
+    <ul class="contact-list" data-animate>
+      <li>
+        <a href="https://linkedin.com/in/seulinkedin" target="_blank" class="contact-btn linkedin">
+          <img src="assets/logos/LinkedinLogo.svg" alt="LinkedIn" />
+          LinkedIn
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/GhostBxD" target="_blank" class="contact-btn github">
+          <img src="assets/logos/github.svg" alt="GitHub" />
+          GitHub
+        </a>
+      </li>
+
+      <li>
+        <a href="https://instagram.com/dan.antunes3" target="_blank" class="contact-btn instagram">
+          <img src="assets/logos/InstagramLogo.svg" alt="Instagram" />
+          Instagram
+        </a>
+      </li>
+
+      <li>
+        <a href="mailto:djantunes93@gmail.com" class="contact-btn email">
+          <img src="assets/logos/EnvelopeSimple.svg" alt="E-mail" />
+          E-mail
+        </a>
+      </li>
+    </ul>
+  </div>
+</footer>
+<button id="backToTop" title="Voltar ao topo">↑</button>
+
+<script src="script.js"></script>
+
 </body>
 </html>
