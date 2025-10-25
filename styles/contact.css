@@ -1,0 +1,88 @@
+#contact {
+  background-color: var(--gray-400);
+  text-align: center;
+  padding: 80px 0;
+  background-image: url("../assets/bg/Background_Contacts.png");
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
+}
+
+#contact .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+#contact h2 {
+  font-family: var(--font-asap);
+  color: var(--red);
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+#contact p {
+  color: var(--gray-300);
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  background-color: var(--gray-500);
+  color: var(--gray-100);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: var(--font-maven);
+  font-weight: 500;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  background-color: var(--gray-300);
+  color: var(--gray-500);
+}
+
+.contact-btn img { 
+  width: 20px;
+  height: 20px;
+}
+
+.contact-btn.linkedin { 
+  background-color: #0a66c2; 
+}
+
+
+.contact-btn.github {
+  background-color: #181717;
+}
+
+
+.contact-btn.instagram { 
+  background-color: #e1306c;
+}
+.contact-btn.email { 
+  background-color: #ea4335; 
+}
+
+
+
+.contact-btn.linkedin,
+.contact-btn.github,
+.contact-btn.instagram,
+.contact-btn.email {
+  color: #fff;
+}
